@@ -17,7 +17,7 @@ A simple yet powerful command-line reminder system that helps you keep track of 
 ### Method 1: Direct Installation (Recommended)
 1. Clone or download the script:
 ```
-[git clone https://github.com/bezdarnosti-yt/reminder-cli.git](https://github.com/bezdarnosti-yt/rem_cli.git)
+https://github.com/bezdarnosti-yt/rem_cli.git
 cd rem_cli
 ```
 
